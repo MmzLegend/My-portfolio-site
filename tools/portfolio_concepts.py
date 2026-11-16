@@ -2,7 +2,7 @@
 Reads portable project data and tracked images; never deploys or fetches assets.
 """
 from pathlib import Path
-import html,json,re
+import html,json,re,runpy
 CONCEPT_SLUGS = {p['slug'] for p in json.loads(Path(__file__).with_name('portfolio_concepts.json').read_text())}
 def apply_concepts(output):
     root=Path(output);origin='https://mmzlegend.github.io/My-portfolio-site/'
@@ -37,3 +37,5 @@ def apply_concepts(output):
     if '/* Independent 2026 concepts:' not in (root/'css/worlds.css').read_text():
      with (root/'css/worlds.css').open('a') as f:f.write('\n/* Independent 2026 concepts: retain the shared portfolio system. */\n.concept-hero{background:#e9e8dd}.concept-hero h1{max-width:100%;}.concept-gallery{padding-top:2rem;padding-bottom:5rem}.concept-gallery-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem;margin-top:2rem}.concept-gallery figure{margin:0}.concept-gallery img{width:100%;display:block}.concept-gallery figcaption{padding-top:.8rem;font-size:.9rem;color:#526054}@media(max-width:700px){.concept-gallery-grid{grid-template-columns:1fr}}\n')
     p=root/'sitemap.xml';s=p.read_text();s=re.sub(r'<url><loc>[^<]*/portfolio/(?:'+ '|'.join(CONCEPT_SLUGS) +r')\.html</loc></url>','',s);s=s.replace('</urlset>',''.join(f'<url><loc>{origin}portfolio/{p["slug"]}.html</loc></url>' for p in projects)+'</urlset>');p.write_text(s)
+    # Resolve relative to this tracked renderer, including when the Mac loads it by file path.
+    runpy.run_path(str(Path(__file__).with_name('approved_3d_cases.py')))['apply_approved_3d'](root)

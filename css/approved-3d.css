@@ -1,0 +1,29 @@
+/* Presentation adjustments only loaded on the 3D study case pages. */
+.study-hero-portrait {
+  max-width: 650px;
+}
+
+.study-gallery figure {
+  padding: 0;
+  background: transparent;
+}
+
+.study-gallery img {
+  height: auto;
+  max-height: none;
+  background: transparent;
+}
+
+.study-gallery figure:last-child:nth-child(odd) {
+  width: 100%;
+  max-width: 800px;
+  justify-self: start;
+}
+
+.study-gallery figure:has(.study-image-portrait) {
+  max-width: 520px;
+}
+
+.study-gallery .study-image-portrait {
+  max-width: 520px;
+}

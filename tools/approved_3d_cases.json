@@ -5,8 +5,8 @@
     "discipline": "3D / Architectural Design",
     "label": "Fictional concept",
     "summary": "A stylised study of the entrance and two-level public atrium of Firstlight Galleria, a fictional mall in RELEC City.",
-    "approach": "The exterior sets the approach to the building. Inside, warm copper, greenery and light connect the public levels and give the atrium a distinct identity.",
-    "credit": "An original fictional RELEC City concept, developed and procedurally modeled in Blender with AI assistance.",
+    "approach": "The copper canopy marks the entrance, while the glazed roof brings daylight into the atrium. Planting softens the edges of the walkways, and the suspended copper-toned centrepiece gives both levels a shared focal point.",
+    "credit": "Tools: Blender for procedural modeling and rendering. This study explores the entrance and atrium of a fictional RELEC City mall.",
     "limits": "These two architectural render details cover the arrival and atrium only. They do not show a completed mall and are not construction documents.",
     "hero": {
       "file": "firstlight-copper-lantern-atrium-detail.webp",
@@ -30,8 +30,8 @@
     "discipline": "3D / Environment Design",
     "label": "Fictional concept",
     "summary": "A modular Blender environment study of a fictional auto repair garage and yard.",
-    "approach": "The service bay, yard and workshop fixtures define the setting. The renders show the same environment from the forecourt, at the bay entrance and from above.",
-    "credit": "An AI-assisted Blender environment study and practice starting point, not a client commission.",
+    "approach": "The wide service bays and open yard give the repair shop a practical layout. Yellow bollards frame the entrance, while warm light spilling from the raised shutter draws attention into the workshop.",
+    "credit": "Tools: Blender for the modular scene and renders. This is a fictional practice environment, not a client commission.",
     "limits": "These are renders of the Blender scene. The environment was not validated in FiveM or Sollumz.",
     "hero": {
       "file": "marrow-hero.webp",
@@ -61,9 +61,9 @@
     "name": "RELEC Furniture & Props",
     "discipline": "3D / Prop Design",
     "label": "Reference-based study",
-    "summary": "Standalone Blender studies of chairs, lighting and mechanics for fictional RELEC interiors, from office furniture to a balcony seating detail.",
-    "approach": "The studies compare upholstery and silhouettes across task, reception and reading chairs. A separate group tests poses for the reclining chair and desk phone, alongside standalone tower and balcony furniture renders.",
-    "credit": "Design selection by Muhammad Mukhtar Zikirullahi, with AI-assisted Blender modeling from visual references.",
+    "summary": "Furniture and prop designs modeled in Blender for fictional RELEC interiors, from an office task chair to balcony seating.",
+    "approach": "The taupe task chair pairs soft upholstery with a silver five-spoke base so the fabric and hardware read distinctly. The reception chairs compare two different backs, padded textile and open mesh. Rounded seating and an oval table give the waiting and reading areas a softer silhouette.",
+    "credit": "Tools: Blender for modeling, rendering and pose studies. Muhammad Mukhtar Zikirullahi selected the designs and reviewed the visual iterations.",
     "limits": "These are renders and pose studies, not finished office or house interiors, production specifications or verified Unreal Engine integration.",
     "hero": {
       "file": "office-taupe-task-chair-front.webp",
@@ -77,63 +77,63 @@
         "width": 924,
         "height": 1050,
         "alt": "Rear three-quarter render showing the task chair's curved shell, adjustable mechanism and wheeled base",
-        "caption": "Taupe task chair: rear upholstery, support hardware and wheeled base."
+        "caption": "Taupe task chair: the rear angle shows how the curved upholstered shell meets the support hardware and wheeled base."
       },
       {
         "file": "office-reception-chairs-front.webp",
         "width": 1461,
         "height": 1050,
         "alt": "Front view of two reception chairs, one in warm grey textile and one with a charcoal mesh back",
-        "caption": "Reception chairs: greige textile and charcoal mesh front views."
+        "caption": "Reception chairs: warm-grey textile gives one chair a fuller silhouette; charcoal mesh keeps the other visually open."
       },
       {
         "file": "office-reception-chairs-rear.webp",
         "width": 1461,
         "height": 1050,
         "alt": "Rear view of the mesh and textile reception chairs, showing their supports, armrests and wheeled bases",
-        "caption": "Reception chairs: rear support details."
+        "caption": "Reception chairs from behind: a comparison of the back supports and how they meet the armrests."
       },
       {
         "file": "office-waiting-room-furniture.webp",
         "width": 1600,
         "height": 978,
         "alt": "Standalone set with three cream lounge chairs, an oval pale table and a warm brown cabinet",
-        "caption": "Waiting-room furniture study: cream seating, oval table and fluted cabinet."
+        "caption": "Waiting room: cream upholstery and a low oval table soften the arrangement, while a fluted wood cabinet adds contrast."
       },
       {
         "file": "office-reading-nest-pair.webp",
         "width": 1527,
         "height": 1050,
         "alt": "Two rounded upholstered reading seats, shown in cream and warm grey",
-        "caption": "Reading Nest: cream and warm-grey reading seats."
+        "caption": "Reading Nest: rounded seats in cream and warm grey explore a softer silhouette for the reading corner."
       },
       {
         "file": "office-brown-executive-chair.webp",
         "width": 1600,
         "height": 1052,
         "alt": "Brown padded executive chair shown upright and in a reclined pose with the footrest extended",
-        "caption": "Brown executive chair: upright and reclined Blender poses."
+        "caption": "Executive chair: upright and reclined poses show how the back and footrest change the profile."
       },
       {
         "file": "office-editing-tower-hero.webp",
         "width": 700,
         "height": 701,
         "alt": "Dark desktop editing tower with a glass side panel and two blue-lit front fans",
-        "caption": "Editing workstation tower: standalone prop render."
+        "caption": "Editing workstation tower: the glass side panel and blue-lit fans make the case readable as a separate prop."
       },
       {
         "file": "office-desk-phone-motion.webp",
         "width": 1200,
         "height": 960,
         "alt": "Six frames show a desk phone resting in place, its handset lifting and returning, and the display during a dialing study",
-        "caption": "Desk phone: selected frames from the handset and keypad motion study."
+        "caption": "Desk phone: frames test how the handset lifts and returns, and how the display reads during dialing."
       },
       {
         "file": "house-balcony-recliners-detail.webp",
         "width": 1068,
         "height": 359,
         "alt": "Cropped balcony view showing two pale recliners and a small round table",
-        "caption": "Balcony furniture detail: two recliners and a side table."
+        "caption": "Balcony: two low recliners are paired with a compact shared side table."
       }
     ]
   }

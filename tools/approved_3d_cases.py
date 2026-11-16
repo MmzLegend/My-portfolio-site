@@ -105,7 +105,7 @@ def case_page(root, case, prefix, suffix):
         f'<div class="site-case-window{hero_style}">{hero_img}</div></div></section>'
         '<section class="wrap case-content"><div class="case-story">'
         '<div><p class="eyebrow">3D portfolio study</p><h2>About the work</h2>'
-        f'<p>{escape(case["approach"])}</p></div><div><h2>Credit and scope</h2>'
+        f'<p>{escape(case["approach"])}</p></div><div><h2>Tools and scope</h2>'
         f'<p>{escape(case["credit"])}</p><p>{escape(case["limits"])}</p></div>'
         '</div></section>' + has_gallery + suffix
     )
@@ -167,7 +167,7 @@ def apply_approved_3d(output, data_file=DATA_FILE):
     block = (
         '<section class="section wrap" id="3d-studies"><div class="section-heading">'
         '<div><p class="eyebrow">Architecture, environments &amp; props</p>'
-        '<h2>AI-assisted projects</h2></div></div><div class="work-grid">'
+        '<h2>Selected 3D studies</h2></div></div><div class="work-grid">'
         + "".join(work_card(root, case, index=True) for case in cases) + "</div></section>"
     )
     changes[index] = remove_marked(index.read_text(encoding="utf-8"), "index").replace(
